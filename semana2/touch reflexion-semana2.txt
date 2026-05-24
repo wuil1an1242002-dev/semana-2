@@ -1,0 +1,8 @@
+Dominar la terminal es vital para un desarrollador porque permite 
+navegar y organizar archivos de forma mucho más rápida y precisa 
+que con una interfaz gráfica.
+ Facilita la automatización de tareas repetitivas mediante scripts 
+ y es fundamental para interactuar con sistemas de control de versiones
+  como Git. Además, prepara el terreno para desplegar aplicaciones en
+   servidores remotos donde solo existe interfaz de texto.
+    En resumen, optimiza el flujo de trabajo y maximiza la productividad.
